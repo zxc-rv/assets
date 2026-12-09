@@ -120,7 +120,7 @@ proxy-groups:
     type: select
     icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Steam.png
     include-all: true
-    proxies: [DIRECT, Заблок. сервисы, Fallback, Fastest]
+    proxies: [PASS, DIRECT, Заблок. сервисы, Fallback, Fastest]
 
   - name: CDN
     type: select
