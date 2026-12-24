@@ -25,6 +25,10 @@
       "url": "https://raw.githubusercontent.com/zxc-rv/assets/main/config_templates/xray/04_outbounds.json"
     },
     {
+      "name": "Outbounds (v26.12.22 и новее)",
+      "url": "https://raw.githubusercontent.com/zxc-rv/assets/main/config_templates/xray/04_outbounds_v26.12.22+.json"
+    },
+    {
       "name": "Routing (только заблокированное, zkeen)",
       "url": "https://raw.githubusercontent.com/zxc-rv/assets/main/config_templates/xray/05_routing_1.json"
     },
